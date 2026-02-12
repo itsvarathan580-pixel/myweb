@@ -6,9 +6,9 @@ const ThemeToggle = () => {
     if (typeof window !== "undefined") {
       const stored = localStorage.getItem("theme");
       if (stored) return stored === "dark";
-      return false; // Default to light
+      return true; // Default to dark
     }
-    return false;
+    return true;
   });
 
   useEffect(() => {
